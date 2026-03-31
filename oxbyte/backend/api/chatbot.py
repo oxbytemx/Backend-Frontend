@@ -1,0 +1,1 @@
+def get_response(message): return {'response': 'Mensaje recibido: ' + message}

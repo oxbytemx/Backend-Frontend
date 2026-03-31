@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@material-tailwind/react": "^2.1.10",
+    "axios": "^1.13.6",
+    "react-feather": "^2.0.10"
+  }
+}
